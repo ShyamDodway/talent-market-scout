@@ -1,0 +1,80 @@
+{
+  "role": "Software engineer",
+  "location": "Texas",
+  "summary": "2-3 sentences",
+  "insights": [
+    {
+      "text": "3 relevant postings were analysed; 3 posted in the last 7 days and 3 in the last 30 (median age 0 days).",
+      "confidence": "Low",
+      "postings_behind": 3,
+      "evidence_urls": [
+        "https://www.arbeitnow.fr/jobs/companies/mirakllabs/software-engineer-java-freelance-bordeaux-74485",
+        "https://www.arbeitnow.fr/jobs/companies/mirakllabs/software-engineer-java-freelance-paris-317954",
+        "https://www.arbeitnow.fr/jobs/companies/mirakllabs/senior-software-engineer-java-paris-227294"
+      ]
+    },
+    {
+      "text": "Top hiring employers: mirakllabs (3).",
+      "confidence": "Low",
+      "postings_behind": 3,
+      "evidence_urls": [
+        "https://www.arbeitnow.fr/jobs/companies/mirakllabs/software-engineer-java-freelance-bordeaux-74485",
+        "https://www.arbeitnow.fr/jobs/companies/mirakllabs/software-engineer-java-freelance-paris-317954",
+        "https://www.arbeitnow.fr/jobs/companies/mirakllabs/senior-software-engineer-java-paris-227294"
+      ]
+    },
+    {
+      "text": "0 of 3 postings (0%) disclose pay.",
+      "confidence": "Low",
+      "postings_behind": 3,
+      "evidence_urls": []
+    },
+    {
+      "text": "Most requested skills (counted once per posting): Java (3).",
+      "confidence": "Low",
+      "postings_behind": 3,
+      "evidence_urls": []
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "string",
+    "salary_band": {
+      "currency": "USD",
+      "period": "year",
+      "median": null,
+      "p25": null,
+      "p75": null,
+      "n_with_salary": 0
+    },
+    "top_skills": [
+      "Java"
+    ],
+    "rationale": "string"
+  },
+  "hiring_outlook": {
+    "label": "Favourable",
+    "reason": "string"
+  },
+  "run_notes": {
+    "questions_asked": [
+      "What type of Engineer? (e.g., Software, Civil, Mechanical)",
+      "Do you want to search for remote roles in Texas (which is a state, not a city) or roles based in Texas (e.g., Austin, Houston)?"
+    ],
+    "answers_given": [
+      "Software engineer",
+      "Whole state of Texas"
+    ],
+    "postings_fetched": 3,
+    "postings_analysed": 3,
+    "sources": [
+      "Arbeitnow+Remotive"
+    ],
+    "broaden_rounds": 2,
+    "assumptions": [],
+    "warnings": [
+      "Only 3 postings found; broadening (retry 1/2): dropped seniority from titles and widened the date window to 60 days.",
+      "Only 3 postings found; broadening (retry 2/2): searched the whole country (dropped city/state) with a 90-day window.",
+      "No posting disclosed usable salary data; no pay band is reported."
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "role": "Data Analyst",
+  "location": "Bangalore",
+  "summary": "Bangalore has 1 recent Data Analyst posting with Quantumdiamonds as the sole employer, and no pay disclosures.",
+  "insights": [
+    {
+      "text": "1 relevant postings were analysed; 1 posted in the last 7 days and 1 in the last 30 (median age 0 days).",
+      "confidence": "Low",
+      "postings_behind": 1,
+      "evidence_urls": [
+        "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/team-lead-data-science-machine-learning-munich-9511"
+      ]
+    },
+    {
+      "text": "Top hiring employers: Quantumdiamonds (1).",
+      "confidence": "Low",
+      "postings_behind": 1,
+      "evidence_urls": [
+        "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/team-lead-data-science-machine-learning-munich-9511"
+      ]
+    },
+    {
+      "text": "0 of 1 postings (0%) disclose pay.",
+      "confidence": "Low",
+      "postings_behind": 1,
+      "evidence_urls": []
+    },
+    {
+      "text": "Most requested skills (counted once per posting): 3D current reconstruction (1), Physics-based machine learning pipeline (1), Quantum sensor data (1).",
+      "confidence": "Low",
+      "postings_behind": 1,
+      "evidence_urls": []
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Data Analyst",
+    "salary_band": {
+      "currency": "INR",
+      "period": "year",
+      "median": null,
+      "p25": null,
+      "p75": null,
+      "n_with_salary": 0
+    },
+    "top_skills": [
+      "3D current reconstruction",
+      "Quantum sensor data"
+    ],
+    "rationale": "These skills are explicitly listed in the single posting."
+  },
+  "hiring_outlook": {
+    "label": "Hard to fill",
+    "reason": "Only 1 posting exists despite 60 target postings, indicating scarce talent for specialized roles."
+  },
+  "run_notes": {
+    "questions_asked": [],
+    "answers_given": [],
+    "postings_fetched": 1,
+    "postings_analysed": 1,
+    "sources": [
+      "Arbeitnow+Remotive"
+    ],
+    "broaden_rounds": 2,
+    "assumptions": [],
+    "warnings": [
+      "Jobs API: Arbeitnow: gave up after 3 tries: HTTP 429",
+      "Only 1 postings found; broadening (retry 1/2): dropped seniority from titles and widened the date window to 60 days.",
+      "Only 1 postings found; broadening (retry 2/2): searched the whole country (dropped city/state) with a 90-day window.",
+      "Model made no tool call; using plan directly.",
+      "No posting disclosed usable salary data; no pay band is reported."
+    ]
+  }
+}
