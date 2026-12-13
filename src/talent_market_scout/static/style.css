@@ -1,0 +1,38 @@
+* { box-sizing: border-box; }
+body { margin: 0; font: 15px/1.5 system-ui, sans-serif; background: #f5f6fa; color: #1b1f2a; }
+header { background: #3b3f9e; color: #fff; padding: 14px 24px; }
+header h1 { margin: 0; font-size: 20px; }
+header small { opacity: .8; }
+main { max-width: 900px; margin: 20px auto; padding: 0 16px; display: grid; gap: 16px; }
+.card { background: #fff; border: 1px solid #dfe2ee; border-radius: 8px; padding: 16px; }
+.card h2 { margin: 0 0 10px; font-size: 16px; }
+.row { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px; }
+label { display: block; font-size: 12px; color: #555; margin-bottom: 2px; }
+input, select, textarea { width: 100%; padding: 8px; border: 1px solid #c8ccdd; border-radius: 6px; font: inherit; }
+button { margin-top: 12px; padding: 9px 18px; border: 0; border-radius: 6px; background: #3b3f9e; color: #fff; font: inherit; cursor: pointer; }
+button:disabled { opacity: .5; cursor: wait; }
+.pause { border-color: #e0a526; background: #fff8e6; }
+.pause .q { margin-bottom: 10px; }
+.steps span { display: inline-block; margin: 2px 4px 2px 0; padding: 2px 8px; background: #eceefa; border-radius: 10px; font-size: 12px; }
+.steps span.cur { background: #3b3f9e; color: #fff; }
+.err { color: #b3261e; }
+.hidden { display: none; }
+.tabs button { margin: 0 6px 8px 0; background: #eceefa; color: #333; }
+.tabs button.on { background: #3b3f9e; color: #fff; }
+pre { background: #10131c; color: #d7dcf0; padding: 12px; border-radius: 6px; overflow: auto; max-height: 520px; white-space: pre-wrap; }
+#md h1 { font-size: 20px; } #md h2 { font-size: 16px; margin: 16px 0 6px; } #md li { margin: 4px 0; }
+.badge { padding: 1px 8px; border-radius: 4px; font-size: 12px; font-weight: 600; }
+.High { background: #dff5e6; color: #14663a; } .Medium { background: #fdeccb; color: #8a5a00; } .Low { background: #e6e8ef; color: #444; }
+
+#flow { width: 100%; max-width: 640px; display: block; margin: 0 auto; }
+#flow .n rect, #flow .n polygon { fill: #fff; stroke: #9aa0c4; stroke-width: 1.5; }
+#flow .n.d polygon { fill: #eceefa; }
+#flow .n.end rect { fill: #1d2040; stroke: #1d2040; }
+#flow text { font-size: 12px; text-anchor: middle; fill: #1b1f2a; }
+#flow .n.end text { fill: #fff; }
+#flow .lbl text { font-size: 10px; fill: #6a7090; font-style: italic; text-anchor: start; }
+#flow .n.done rect, #flow .n.done polygon { fill: #dff5e6; stroke: #2e9e5b; }
+#flow .n.end.done rect { fill: #14663a; stroke: #14663a; }
+#flow .n.cur rect, #flow .n.cur polygon { fill: #dfe3ff; stroke: #3b3f9e; stroke-width: 3; animation: pulse 1s infinite alternate; }
+#flow .n.pause rect, #flow .n.pause polygon { fill: #fff1cf; stroke: #e0a526; stroke-width: 3; }
+@keyframes pulse { from { opacity: 1; } to { opacity: .55; } }
