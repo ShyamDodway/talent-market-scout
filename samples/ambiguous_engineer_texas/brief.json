@@ -1,80 +1,91 @@
 {
-  "role": "Software engineer",
+  "role": "Software Engineer",
   "location": "Texas",
-  "summary": "2-3 sentences",
+  "summary": "The Texas software engineer market shows strong recent activity with 107 postings analysed, led by employers such as DataAnnotation and Housecall Pro. Pay transparency is low, with only 11 percent of postings disclosing salary information.",
   "insights": [
     {
-      "text": "3 relevant postings were analysed; 3 posted in the last 7 days and 3 in the last 30 (median age 0 days).",
-      "confidence": "Low",
-      "postings_behind": 3,
+      "text": "107 relevant postings were analysed; 55 posted in the last 7 days and 107 in the last 30 (median age 6 days). Hiring momentum is high, with over half of the 107 analysed postings published in the last 7 days.",
+      "confidence": "High",
+      "postings_behind": 107,
       "evidence_urls": [
-        "https://www.arbeitnow.fr/jobs/companies/mirakllabs/software-engineer-java-freelance-bordeaux-74485",
-        "https://www.arbeitnow.fr/jobs/companies/mirakllabs/software-engineer-java-freelance-paris-317954",
-        "https://www.arbeitnow.fr/jobs/companies/mirakllabs/senior-software-engineer-java-paris-227294"
+        "https://www.adzuna.com/land/ad/5996272986?se=fMsoZ-P28RGj6o5JssM-ew&utm_medium=api&utm_source=8833f5c8&v=D0751045F091DA8EF7357088E0270AE12E888FC6",
+        "https://www.adzuna.com/land/ad/5996272974?se=fMsoZ-P28RGj6o5JssM-ew&utm_medium=api&utm_source=8833f5c8&v=96E9191A544DCEB7979027C4FDFF5A0AE27FFAC3",
+        "https://www.adzuna.com/land/ad/5996272924?se=fMsoZ-P28RGj6o5JssM-ew&utm_medium=api&utm_source=8833f5c8&v=A18AE50084588ED36079498DADB5866CC11AF90C"
       ]
     },
     {
-      "text": "Top hiring employers: mirakllabs (3).",
-      "confidence": "Low",
-      "postings_behind": 3,
+      "text": "Top hiring employers: DataAnnotation (17), Housecall Pro (6), Revature (6), Judge Group, Inc. (5), Capital One (5). Hiring is distributed among top organizations, with DataAnnotation leading the volume of postings.",
+      "confidence": "High",
+      "postings_behind": 39,
       "evidence_urls": [
-        "https://www.arbeitnow.fr/jobs/companies/mirakllabs/software-engineer-java-freelance-bordeaux-74485",
-        "https://www.arbeitnow.fr/jobs/companies/mirakllabs/software-engineer-java-freelance-paris-317954",
-        "https://www.arbeitnow.fr/jobs/companies/mirakllabs/senior-software-engineer-java-paris-227294"
+        "https://www.adzuna.com/land/ad/5978285826?se=fMsoZ-P28RGj6o5JssM-ew&utm_medium=api&utm_source=8833f5c8&v=C2D91B5A20C3E336274C578841542E99560F0EB3",
+        "https://www.adzuna.com/land/ad/5978094675?se=fMsoZ-P28RGj6o5JssM-ew&utm_medium=api&utm_source=8833f5c8&v=1103889DE5A8EE51C272F11E0E1CF3EDBADCE7D0",
+        "https://www.adzuna.com/land/ad/5981751202?se=fMsoZ-P28RGj6o5JssM-ew&utm_medium=api&utm_source=8833f5c8&v=DE3A993E7CEBE0AC3F3DFE52EE5FFF1A72C2F937"
       ]
     },
     {
-      "text": "0 of 3 postings (0%) disclose pay.",
-      "confidence": "Low",
-      "postings_behind": 3,
+      "text": "Median annual pay is USD 148,750 (middle 50%: 135,930-191,000) across 12 postings that disclose pay. Compensation is lucrative for positions that share figures, with a median annual pay of USD 148,750.",
+      "confidence": "Medium",
+      "postings_behind": 12,
+      "evidence_urls": [
+        "https://www.adzuna.com/land/ad/5996272986?se=fMsoZ-P28RGj6o5JssM-ew&utm_medium=api&utm_source=8833f5c8&v=D0751045F091DA8EF7357088E0270AE12E888FC6",
+        "https://www.adzuna.com/land/ad/5996272974?se=fMsoZ-P28RGj6o5JssM-ew&utm_medium=api&utm_source=8833f5c8&v=96E9191A544DCEB7979027C4FDFF5A0AE27FFAC3",
+        "https://www.adzuna.com/land/ad/5996272924?se=fMsoZ-P28RGj6o5JssM-ew&utm_medium=api&utm_source=8833f5c8&v=A18AE50084588ED36079498DADB5866CC11AF90C"
+      ]
+    },
+    {
+      "text": "12 of 107 postings (11%) disclose pay. Candidates will find limited salary data in job advertisements since only a small fraction disclose pay.",
+      "confidence": "High",
+      "postings_behind": 107,
       "evidence_urls": []
     },
     {
-      "text": "Most requested skills (counted once per posting): Java (3).",
-      "confidence": "Low",
-      "postings_behind": 3,
+      "text": "Most requested skills (counted once per posting): Machine Learning (16), DevOps (16), Back-end (15), Front-end (15), Java (13), Full-stack (11), React (9), Python (9). Technical requirements are evenly split, with Machine Learning and DevOps emerging as the most requested skills.",
+      "confidence": "High",
+      "postings_behind": 67,
       "evidence_urls": []
     }
   ],
   "recommendations": {
-    "suggested_job_title": "string",
+    "suggested_job_title": "Software Engineer",
     "salary_band": {
       "currency": "USD",
       "period": "year",
-      "median": null,
-      "p25": null,
-      "p75": null,
-      "n_with_salary": 0
+      "median": 148750.0,
+      "p25": 135930.0,
+      "p75": 191000.0,
+      "n_with_salary": 12
     },
     "top_skills": [
-      "Java"
+      "Machine Learning",
+      "DevOps",
+      "Back-end",
+      "Front-end",
+      "Java",
+      "Full-stack",
+      "React",
+      "Python"
     ],
-    "rationale": "string"
+    "rationale": "These skills reflect the most frequently requested technical competencies across all analysed postings."
   },
   "hiring_outlook": {
-    "label": "Favourable",
-    "reason": "string"
+    "label": "Competitive",
+    "reason": "Many employers are actively chasing talent while only a small minority disclose pay."
   },
   "run_notes": {
     "questions_asked": [
-      "What type of Engineer? (e.g., Software, Civil, Mechanical)",
-      "Do you want to search for remote roles in Texas (which is a state, not a city) or roles based in Texas (e.g., Austin, Houston)?"
+      "What specific type of engineer are you hiring for, such as Software Engineer, Civil Engineer, or Mechanical Engineer?"
     ],
     "answers_given": [
-      "Software engineer",
-      "Whole state of Texas"
+      "Software Engineer"
     ],
-    "postings_fetched": 3,
-    "postings_analysed": 3,
+    "postings_fetched": 107,
+    "postings_analysed": 107,
     "sources": [
-      "Arbeitnow+Remotive"
+      "Adzuna"
     ],
-    "broaden_rounds": 2,
+    "broaden_rounds": 0,
     "assumptions": [],
-    "warnings": [
-      "Only 3 postings found; broadening (retry 1/2): dropped seniority from titles and widened the date window to 60 days.",
-      "Only 3 postings found; broadening (retry 2/2): searched the whole country (dropped city/state) with a 90-day window.",
-      "No posting disclosed usable salary data; no pay band is reported."
-    ]
+    "warnings": []
   }
 }

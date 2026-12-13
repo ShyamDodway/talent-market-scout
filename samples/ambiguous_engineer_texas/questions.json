@@ -1,10 +1,6 @@
 [
   {
-    "question": "What type of Engineer? (e.g., Software, Civil, Mechanical)",
-    "answer": "Software engineer"
-  },
-  {
-    "question": "Do you want to search for remote roles in Texas (which is a state, not a city) or roles based in Texas (e.g., Austin, Houston)?",
-    "answer": "Whole state of Texas"
+    "question": "What specific type of engineer are you hiring for, such as Software Engineer, Civil Engineer, or Mechanical Engineer?",
+    "answer": "Software Engineer"
   }
 ]

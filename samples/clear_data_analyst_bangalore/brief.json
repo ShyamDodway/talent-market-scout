@@ -1,34 +1,48 @@
 {
   "role": "Data Analyst",
   "location": "Bangalore",
-  "summary": "Bangalore has 1 recent Data Analyst posting with Quantumdiamonds as the sole employer, and no pay disclosures.",
+  "summary": "The Bangalore market for Data Analyst roles features 85 recent postings, led by top employers such as Eurofins GSC IT DC, TE Connectivity, and Amazon. Pay is rarely disclosed, with only 7 out of 85 postings providing compensation details.",
   "insights": [
     {
-      "text": "1 relevant postings were analysed; 1 posted in the last 7 days and 1 in the last 30 (median age 0 days).",
-      "confidence": "Low",
-      "postings_behind": 1,
+      "text": "85 relevant postings were analysed; 36 posted in the last 7 days and 85 in the last 30 (median age 8 days). The market shows strong, steady hiring activity with a high volume of recent postings in the past week and month.",
+      "confidence": "High",
+      "postings_behind": 85,
       "evidence_urls": [
-        "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/team-lead-data-science-machine-learning-munich-9511"
+        "https://www.adzuna.in/details/5969568911?utm_medium=api&utm_source=8833f5c8",
+        "https://www.adzuna.in/details/5983734064?utm_medium=api&utm_source=8833f5c8",
+        "https://www.adzuna.in/details/5989783492?utm_medium=api&utm_source=8833f5c8"
       ]
     },
     {
-      "text": "Top hiring employers: Quantumdiamonds (1).",
-      "confidence": "Low",
-      "postings_behind": 1,
+      "text": "Top hiring employers: Eurofins GSC IT DC (3), TE Connectivity (3), Amazon (3), Smiths Detection (2), India\u2019s first online school (2). Hiring is currently dispersed among top employers rather than dominated by a single company.",
+      "confidence": "Medium",
+      "postings_behind": 13,
       "evidence_urls": [
-        "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/team-lead-data-science-machine-learning-munich-9511"
+        "https://www.adzuna.in/details/5969568911?utm_medium=api&utm_source=8833f5c8",
+        "https://www.adzuna.in/details/5988869393?utm_medium=api&utm_source=8833f5c8",
+        "https://www.adzuna.in/details/5988869388?utm_medium=api&utm_source=8833f5c8"
       ]
     },
     {
-      "text": "0 of 1 postings (0%) disclose pay.",
+      "text": "Median annual pay is INR 1,450,000 (middle 50%: 1,250,000-1,650,000) across 7 postings that disclose pay. Compensation remains competitive for the few roles that transparently share salary information.",
       "confidence": "Low",
-      "postings_behind": 1,
+      "postings_behind": 7,
+      "evidence_urls": [
+        "https://www.adzuna.in/details/5987233012?utm_medium=api&utm_source=8833f5c8",
+        "https://www.adzuna.in/details/5997996462?utm_medium=api&utm_source=8833f5c8",
+        "https://www.adzuna.in/details/5964494066?utm_medium=api&utm_source=8833f5c8"
+      ]
+    },
+    {
+      "text": "7 of 85 postings (8%) disclose pay. Employers seldom publish salary details, making market benchmarking more challenging for candidates.",
+      "confidence": "High",
+      "postings_behind": 85,
       "evidence_urls": []
     },
     {
-      "text": "Most requested skills (counted once per posting): 3D current reconstruction (1), Physics-based machine learning pipeline (1), Quantum sensor data (1).",
-      "confidence": "Low",
-      "postings_behind": 1,
+      "text": "Most requested skills (counted once per posting): SQL (6), Spark (5), Data Governance (5), Databricks (4), Data Science (4), Python (3), Data Analytics (3), Business Intelligence (3). Technical capabilities like SQL, Spark, and Data Governance are the most heavily requested by employers.",
+      "confidence": "High",
+      "postings_behind": 45,
       "evidence_urls": []
     }
   ],
@@ -37,37 +51,37 @@
     "salary_band": {
       "currency": "INR",
       "period": "year",
-      "median": null,
-      "p25": null,
-      "p75": null,
-      "n_with_salary": 0
+      "median": 1450000.0,
+      "p25": 1250000.0,
+      "p75": 1650000.0,
+      "n_with_salary": 7
     },
     "top_skills": [
-      "3D current reconstruction",
-      "Quantum sensor data"
+      "SQL",
+      "Spark",
+      "Data Governance",
+      "Databricks",
+      "Data Science",
+      "Python",
+      "Data Analytics",
+      "Business Intelligence"
     ],
-    "rationale": "These skills are explicitly listed in the single posting."
+    "rationale": "These skills are the most frequently requested across the analyzed job postings."
   },
   "hiring_outlook": {
-    "label": "Hard to fill",
-    "reason": "Only 1 posting exists despite 60 target postings, indicating scarce talent for specialized roles."
+    "label": "Competitive",
+    "reason": "Many employers are chasing the same profile while very few postings disclose pay."
   },
   "run_notes": {
     "questions_asked": [],
     "answers_given": [],
-    "postings_fetched": 1,
-    "postings_analysed": 1,
+    "postings_fetched": 85,
+    "postings_analysed": 85,
     "sources": [
-      "Arbeitnow+Remotive"
+      "Adzuna"
     ],
-    "broaden_rounds": 2,
+    "broaden_rounds": 0,
     "assumptions": [],
-    "warnings": [
-      "Jobs API: Arbeitnow: gave up after 3 tries: HTTP 429",
-      "Only 1 postings found; broadening (retry 1/2): dropped seniority from titles and widened the date window to 60 days.",
-      "Only 1 postings found; broadening (retry 2/2): searched the whole country (dropped city/state) with a 90-day window.",
-      "Model made no tool call; using plan directly.",
-      "No posting disclosed usable salary data; no pay band is reported."
-    ]
+    "warnings": []
   }
 }

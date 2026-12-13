@@ -1,29 +1,25 @@
 # Talent Market Brief: Data Analyst - Bangalore
 
 ## Summary
-Bangalore has 1 recent Data Analyst posting with Quantumdiamonds as the sole employer, and no pay disclosures.
+The Bangalore market for Data Analyst roles features 85 recent postings, led by top employers such as Eurofins GSC IT DC, TE Connectivity, and Amazon. Pay is rarely disclosed, with only 7 out of 85 postings providing compensation details.
 
 ## Insights
-- **[Low]** 1 relevant postings were analysed; 1 posted in the last 7 days and 1 in the last 30 (median age 0 days). _(based on 1 postings)_
-- **[Low]** Top hiring employers: Quantumdiamonds (1). _(based on 1 postings)_
-- **[Low]** 0 of 1 postings (0%) disclose pay. _(based on 1 postings)_
-- **[Low]** Most requested skills (counted once per posting): 3D current reconstruction (1), Physics-based machine learning pipeline (1), Quantum sensor data (1). _(based on 1 postings)_
+- **[High]** 85 relevant postings were analysed; 36 posted in the last 7 days and 85 in the last 30 (median age 8 days). The market shows strong, steady hiring activity with a high volume of recent postings in the past week and month. _(based on 85 postings)_
+- **[Medium]** Top hiring employers: Eurofins GSC IT DC (3), TE Connectivity (3), Amazon (3), Smiths Detection (2), India’s first online school (2). Hiring is currently dispersed among top employers rather than dominated by a single company. _(based on 13 postings)_
+- **[Low]** Median annual pay is INR 1,450,000 (middle 50%: 1,250,000-1,650,000) across 7 postings that disclose pay. Compensation remains competitive for the few roles that transparently share salary information. _(based on 7 postings)_
+- **[High]** 7 of 85 postings (8%) disclose pay. Employers seldom publish salary details, making market benchmarking more challenging for candidates. _(based on 85 postings)_
+- **[High]** Most requested skills (counted once per posting): SQL (6), Spark (5), Data Governance (5), Databricks (4), Data Science (4), Python (3), Data Analytics (3), Business Intelligence (3). Technical capabilities like SQL, Spark, and Data Governance are the most heavily requested by employers. _(based on 45 postings)_
 
 ## Recommendations
 - **Suggested job title:** Data Analyst
-- **Salary band:** not available (no usable disclosed pay)
-- **Skills to lead the JD with:** 3D current reconstruction, Quantum sensor data
-- **Why:** These skills are explicitly listed in the single posting.
+- **Salary band:** INR 1,250,000 - 1,650,000 per year (median 1,450,000; n=7)
+- **Skills to lead the JD with:** SQL, Spark, Data Governance, Databricks, Data Science, Python, Data Analytics, Business Intelligence
+- **Why:** These skills are the most frequently requested across the analyzed job postings.
 
-## Hiring outlook: Hard to fill
-Only 1 posting exists despite 60 target postings, indicating scarce talent for specialized roles.
+## Hiring outlook: Competitive
+Many employers are chasing the same profile while very few postings disclose pay.
 
 ## Run notes
 - Questions asked: none
 - Answers given: none
-- Postings fetched/analysed: 1/1 (sources: Arbeitnow+Remotive; broadening retries: 2)
-- Warning: Jobs API: Arbeitnow: gave up after 3 tries: HTTP 429
-- Warning: Only 1 postings found; broadening (retry 1/2): dropped seniority from titles and widened the date window to 60 days.
-- Warning: Only 1 postings found; broadening (retry 2/2): searched the whole country (dropped city/state) with a 90-day window.
-- Warning: Model made no tool call; using plan directly.
-- Warning: No posting disclosed usable salary data; no pay band is reported.
+- Postings fetched/analysed: 85/85 (sources: Adzuna; broadening retries: 0)
